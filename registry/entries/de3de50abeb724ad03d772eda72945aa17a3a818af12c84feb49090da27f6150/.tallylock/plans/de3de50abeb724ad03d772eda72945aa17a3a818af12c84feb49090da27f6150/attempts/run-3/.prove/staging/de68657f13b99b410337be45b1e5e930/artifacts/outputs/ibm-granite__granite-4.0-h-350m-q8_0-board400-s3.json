@@ -1,0 +1,25 @@
+{
+  "checker_version": "cz.checker.v3",
+  "forge_version": "cz.forge.v0.0.2",
+  "format_failures": 2,
+  "gen_tokens_per_s": 167.59,
+  "ledger_root": "12118c32608cc8769fc5b43a81d7b292a75f30d5d522d6159c254d53461003ad",
+  "model_id": "ibm-granite__granite-4.0-h-350m-q8_0",
+  "n_tasks": 400,
+  "params_m": 340.0,
+  "sample_seed_base": 3,
+  "sampler": {
+    "min_p": 0.05,
+    "top_k": 40,
+    "top_p": 0.95
+  },
+  "samples": 1,
+  "solved": 104,
+  "tasks_sha256": "8cfbd91929fb90d6a281cfbcfc1c87548b3a91f6e938e6d34ce9145aec82f913",
+  "temperature": 0.7,
+  "template": "P3",
+  "tokens_in": 38778,
+  "tokens_out": 5945,
+  "wall_s": 35.4745018,
+  "weight_sha256": "b58f4102317be22b2380cad89b9e6ac10f4c8c7b36288a967c618951aca288f5"
+}

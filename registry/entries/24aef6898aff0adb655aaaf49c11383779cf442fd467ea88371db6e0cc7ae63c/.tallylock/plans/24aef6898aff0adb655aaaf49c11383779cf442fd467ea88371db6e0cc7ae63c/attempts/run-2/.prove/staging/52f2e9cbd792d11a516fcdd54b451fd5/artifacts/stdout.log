@@ -1,0 +1,29 @@
+using Vulkan1 for "RX 9070 XT"
+llama-server pid 3168, log C:/colony-zero/run/tallylock-board\board400-s2-ibm-granite__granite-4.0-350m-q8_0-server.log
+{"checker_version":"cz.checker.v3","forge_version":"cz.forge.v0.0.2","format_failures":28,"gen_tokens_per_s":367.02,"ledger_root":"e4bcb20e69c63298fc19dc775726e070122b704623177a5d8e682c9c44ce2b15","model_id":"ibm-granite__granite-4.0-350m-q8_0","n_tasks":400,"params_m":352.0,"sample_seed_base":2,"sampler":{"min_p":0.05,"top_k":40,"top_p":0.95},"samples":1,"solved":88,"tasks_sha256":"8cfbd91929fb90d6a281cfbcfc1c87548b3a91f6e938e6d34ce9145aec82f913","temperature":0.7,"template":"P3","tokens_in":38778,"tokens_out":5735,"wall_s":15.6258364,"weight_sha256":"1428057c3813398493fcfb2fd83ffcb1c9caa6a8862d9cf71553acebe2b390b9"}
+{
+  "checker_version": "cz.checker.v3",
+  "forge_version": "cz.forge.v0.0.2",
+  "format_failures": 28,
+  "gen_tokens_per_s": 367.02,
+  "ledger_root": "e4bcb20e69c63298fc19dc775726e070122b704623177a5d8e682c9c44ce2b15",
+  "model_id": "ibm-granite__granite-4.0-350m-q8_0",
+  "n_tasks": 400,
+  "params_m": 352.0,
+  "sample_seed_base": 2,
+  "sampler": {
+    "min_p": 0.05,
+    "top_k": 40,
+    "top_p": 0.95
+  },
+  "samples": 1,
+  "solved": 88,
+  "tasks_sha256": "8cfbd91929fb90d6a281cfbcfc1c87548b3a91f6e938e6d34ce9145aec82f913",
+  "temperature": 0.7,
+  "template": "P3",
+  "tokens_in": 38778,
+  "tokens_out": 5735,
+  "wall_s": 15.6258364,
+  "weight_sha256": "1428057c3813398493fcfb2fd83ffcb1c9caa6a8862d9cf71553acebe2b390b9"
+}
+tallylock: score=88/400

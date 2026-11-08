@@ -1,0 +1,25 @@
+{
+  "checker_version": "cz.checker.v3",
+  "forge_version": "cz.forge.v0.0.2",
+  "format_failures": 168,
+  "gen_tokens_per_s": 425.65,
+  "ledger_root": "df46ef8eb2ec941793a92314aa27e807b8d37ee7cde1ecdeb2f657b5d607ee93",
+  "model_id": "Qwen__Qwen3-0.6B-q8_0",
+  "n_tasks": 400,
+  "params_m": 600.0,
+  "sample_seed_base": 1,
+  "sampler": {
+    "min_p": 0.05,
+    "top_k": 40,
+    "top_p": 0.95
+  },
+  "samples": 1,
+  "solved": 107,
+  "tasks_sha256": "8cfbd91929fb90d6a281cfbcfc1c87548b3a91f6e938e6d34ce9145aec82f913",
+  "temperature": 0.7,
+  "template": "P3",
+  "tokens_in": 32636,
+  "tokens_out": 18028,
+  "wall_s": 42.3538086,
+  "weight_sha256": "ba247426cd8c29bd39912e0fc6509f38eb8c4f0abce62ce5ab29af6ac1adb435"
+}

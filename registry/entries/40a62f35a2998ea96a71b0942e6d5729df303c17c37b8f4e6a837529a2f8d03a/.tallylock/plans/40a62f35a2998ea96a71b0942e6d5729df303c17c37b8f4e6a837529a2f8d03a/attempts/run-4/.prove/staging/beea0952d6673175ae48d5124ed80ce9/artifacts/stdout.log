@@ -1,0 +1,29 @@
+using Vulkan1 for "RX 9070 XT"
+llama-server pid 38616, log C:/colony-zero/run/tallylock-board\board400-s4-Qwen__Qwen3-0.6B-q8_0-server.log
+{"checker_version":"cz.checker.v3","forge_version":"cz.forge.v0.0.2","format_failures":172,"gen_tokens_per_s":415.12,"ledger_root":"58a7c9bfcd85e248856db02fc2a30e147b55eaa206ce3a391270f94a32a14b59","model_id":"Qwen__Qwen3-0.6B-q8_0","n_tasks":400,"params_m":600.0,"sample_seed_base":4,"sampler":{"min_p":0.05,"top_k":40,"top_p":0.95},"samples":1,"solved":114,"tasks_sha256":"8cfbd91929fb90d6a281cfbcfc1c87548b3a91f6e938e6d34ce9145aec82f913","temperature":0.7,"template":"P3","tokens_in":32636,"tokens_out":15788,"wall_s":38.0326736,"weight_sha256":"ba247426cd8c29bd39912e0fc6509f38eb8c4f0abce62ce5ab29af6ac1adb435"}
+{
+  "checker_version": "cz.checker.v3",
+  "forge_version": "cz.forge.v0.0.2",
+  "format_failures": 172,
+  "gen_tokens_per_s": 415.12,
+  "ledger_root": "58a7c9bfcd85e248856db02fc2a30e147b55eaa206ce3a391270f94a32a14b59",
+  "model_id": "Qwen__Qwen3-0.6B-q8_0",
+  "n_tasks": 400,
+  "params_m": 600.0,
+  "sample_seed_base": 4,
+  "sampler": {
+    "min_p": 0.05,
+    "top_k": 40,
+    "top_p": 0.95
+  },
+  "samples": 1,
+  "solved": 114,
+  "tasks_sha256": "8cfbd91929fb90d6a281cfbcfc1c87548b3a91f6e938e6d34ce9145aec82f913",
+  "temperature": 0.7,
+  "template": "P3",
+  "tokens_in": 32636,
+  "tokens_out": 15788,
+  "wall_s": 38.0326736,
+  "weight_sha256": "ba247426cd8c29bd39912e0fc6509f38eb8c4f0abce62ce5ab29af6ac1adb435"
+}
+tallylock: score=114/400
