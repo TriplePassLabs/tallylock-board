@@ -14,7 +14,7 @@ jobs:
         with:
           python-version: '3.12'
       - name: Install TallyLock
-        run: python -m pip install tallylock==0.1.0a3
+        run: python -m pip install tallylock==0.1.0a4
       - name: Re-verify every entry
         run: tallylock registry verify registry --json
       - name: Build the board
