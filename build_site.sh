@@ -10,12 +10,15 @@ python3 - "$out/index.html" <<'PY'
 import sys
 from pathlib import Path
 page = Path(sys.argv[1]); html = page.read_text()
-fonts = ('<link rel="preconnect" href="https://fonts.googleapis.com">\n<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n'
-         '<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">\n'
+fonts = ('<style>@font-face{font-family:"Schibsted Grotesk";src:url(/assets/schib.woff2) format("woff2");font-weight:400 900;font-display:swap}</style>\n'
+         '<link rel="icon" href="/favicon.svg" type="image/svg+xml">\n'
          '<link rel="canonical" href="https://triplepasslabs.com/tallylock/board/">\n'
+         '<meta name="theme-color" content="#000000">\n'
          '<meta name="description" content="TallyLock Receipts Board: AI eval results with every run counted, re-checked from their records.">\n')
-nav = ('<p style="margin:0 0 28px;font-size:0.9rem"><a href="/" style="color:inherit;font-weight:800;text-decoration:none">TRIPLE::PASS LABS</a>'
-       ' &nbsp;/&nbsp; <a href="/tallylock/">TallyLock</a> &nbsp;/&nbsp; <a href="https://github.com/TriplePassLabs/tallylock-board">Registry and how to submit</a></p>\n')
+link = 'style="color:inherit;margin-right:12px;padding:12px 0;display:inline-block"'
+nav = ('<p style="margin:0 0 34px;font-weight:600;font-size:0.95rem"><a href="/" style="color:inherit;font-weight:900;text-decoration:none;margin-right:14px;padding:12px 0;display:inline-block">'
+       'TRIPLE<span style="color:var(--accent)">::</span>PASS</a>'
+       f'<a href="/tallylock/" {link}>TallyLock</a><a href="https://github.com/TriplePassLabs/tallylock-board" {link}>How to submit</a></p>\n')
 assert html.count("</head>") == 1 and html.count("<main>\n") == 1
 page.write_text(html.replace("</head>", fonts + "</head>").replace("<main>\n", "<main>\n" + nav))
 PY
