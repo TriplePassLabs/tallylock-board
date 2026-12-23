@@ -1,0 +1,6 @@
+{
+  "format": "tallylock.registry-benchmarks.v1",
+  "asks": {
+    "8cfbd91929fb90d6a281cfbcfc1c87548b3a91f6e938e6d34ce9145aec82f913": "400 short tasks, 100 of each kind: arithmetic in steps, following arrows from point to point, turning an order note into data fields, and changing a list of numbers. The score is the share of the tasks that a model solved. An answer in the wrong form counts as not solved."
+  }
+}

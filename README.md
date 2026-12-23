@@ -9,6 +9,8 @@ The public registry behind the [Receipts Board](https://triplepasslabs.com/tally
 - Which entries are too close to tell apart.
 - A rank only among entries with the same test set, harness, prompt and decoding settings.
 - What stands behind the times: `anchored` (public timestamp services and Bitcoin), `signed`, or `declared` (the submitter says so).
+- How many runs the record of an entry has room for. The last runs can be left out before somebody submits, and only a record with exactly its number of runs shows that none is missing.
+- What each benchmark asks, in one sentence of this registry's owner (`registry/benchmarks.json`).
 
 A receipt shows that the plan, the runs and the hashes of their outputs existed by a stated time and were not changed later. It does not show that the eval ran honestly, which model was used, or that nothing ran outside the tool.
 
@@ -21,11 +23,11 @@ tallylock registry verify tallylock-board/registry
 tallylock board tallylock-board/registry --out board-site
 ```
 
-You can also open the receipt file of an entry in [your browser](https://triplepasslabs.com/tallylock/verify/). It stays on your computer.
+You can also check an entry in your browser: open it on the board and tap "Check it in your browser". The [check page](https://triplepasslabs.com/tallylock/verify/) opens receipt files from your computer too, and sends them nowhere.
 
 ## Add an entry
 
-1. Record your runs: `tallylock run --repeat 5 -- python eval.py --seed {seed}`, then `tallylock score`.
+1. Record your runs: `tallylock run --repeat 5 --max-attempts 5 -- python eval.py --seed {seed}`, then `tallylock score`. With `--max-attempts 5` the entry shows that none of the five runs is missing.
 2. Add the plan to a fork of this repository:
    `tallylock registry add registry /path/to/your/repo PLAN_ID --title "Model X on benchmark Y" --trust anchored --submitted-by "your name"`
 3. Open a pull request. The workflow of this repository then runs `tallylock registry verify` on every entry.
