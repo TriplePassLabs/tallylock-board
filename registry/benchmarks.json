@@ -1,6 +1,8 @@
 {
   "format": "tallylock.registry-benchmarks.v1",
   "asks": {
-    "8cfbd91929fb90d6a281cfbcfc1c87548b3a91f6e938e6d34ce9145aec82f913": "400 short tasks, 100 of each kind: arithmetic in steps, following arrows from point to point, turning an order note into data fields, and changing a list of numbers. The score is the share of the tasks that a model solved. An answer in the wrong form counts as not solved."
+    "8cfbd91929fb90d6a281cfbcfc1c87548b3a91f6e938e6d34ce9145aec82f913": "400 short tasks, 100 of each kind: arithmetic in steps, following arrows from point to point, turning an order note into data fields, and changing a list of numbers. The score is the share of the tasks that a model solved. An answer in the wrong form counts as not solved.",
+    "131039241bff6a868bb6652788d51c8927f5a240d05f13ebb49bf994af25d696": "1,319 math word problems at the level of grade school, all test questions of GSM8K. The answer to each is one number. The score is the share of problems that a model solved. An answer without a readable number counts as not solved.",
+    "39b360a54267ca893c1dcc5ef4daad9854d9e497e303221ee1bbc844c61e7214": "1,000 exam questions of MMLU-Pro, chosen by a fixed rule before the first run. They come from 14 fields, such as law, physics and psychology, and most have ten options. The score is the share that a model answered right. An answer that names no letter counts as not right."
   }
 }

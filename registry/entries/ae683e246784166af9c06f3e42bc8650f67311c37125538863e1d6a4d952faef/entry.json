@@ -1,0 +1,12 @@
+{
+  "claim": "pass rate 0.940 mean \u00b1 0.002 (95% CI), worst 0.934; 24788 of 26380 case runs passed, 0 errors, 0 missing; 20 runs, 20 completed, 0 failed; via cases-jsonl-v1; lock 13103924 (1319 cases); plan ae683e24 (1 of 3 in repo); ledger d4f9d661; tallylock check",
+  "format": "tallylock.registry-entry.v1",
+  "links": [
+    "https://github.com/TriplePassLabs/tallylock-noise-study"
+  ],
+  "plan_id": "ae683e246784166af9c06f3e42bc8650f67311c37125538863e1d6a4d952faef",
+  "source": "tallylock",
+  "submitted_by": "Triple::Pass Labs",
+  "title": "Qwen3-4B-Instruct-2507 on GSM8K, temperature 0.7",
+  "trust": "anchored"
+}

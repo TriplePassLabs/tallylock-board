@@ -1,0 +1,12 @@
+{
+  "claim": "pass rate 0.907 mean \u00b1 0.004 (95% CI), worst 0.898; 11957 of 13190 case runs passed, 0 errors, 0 missing; 10 runs, 10 completed, 0 failed; via cases-jsonl-v1; lock 13103924 (1319 cases); plan df544e8f (3 of 3 in repo); ledger 36e51416; tallylock check",
+  "format": "tallylock.registry-entry.v1",
+  "links": [
+    "https://github.com/TriplePassLabs/tallylock-noise-study"
+  ],
+  "plan_id": "df544e8f0cf31f305a9dd1153772dff73a9c7f2213a45b0d30fe39b518d3a0e0",
+  "source": "tallylock",
+  "submitted_by": "Triple::Pass Labs",
+  "title": "Phi-4-mini-instruct on GSM8K, temperature 0",
+  "trust": "anchored"
+}

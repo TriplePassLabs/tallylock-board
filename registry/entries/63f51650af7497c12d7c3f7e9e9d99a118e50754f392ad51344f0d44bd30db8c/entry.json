@@ -1,0 +1,12 @@
+{
+  "claim": "pass rate 0.847 mean \u00b1 0.004 (95% CI), worst 0.833; 22350 of 26380 case runs passed, 0 errors, 0 missing; 20 runs, 20 completed, 0 failed; via cases-jsonl-v1; lock 13103924 (1319 cases); plan 63f51650 (1 of 3 in repo); ledger 33d131b8; tallylock check",
+  "format": "tallylock.registry-entry.v1",
+  "links": [
+    "https://github.com/TriplePassLabs/tallylock-noise-study"
+  ],
+  "plan_id": "63f51650af7497c12d7c3f7e9e9d99a118e50754f392ad51344f0d44bd30db8c",
+  "source": "tallylock",
+  "submitted_by": "Triple::Pass Labs",
+  "title": "SmolLM3-3B on GSM8K, temperature 0.7",
+  "trust": "anchored"
+}

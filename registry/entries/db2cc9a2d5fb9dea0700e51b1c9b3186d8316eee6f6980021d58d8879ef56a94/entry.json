@@ -1,0 +1,12 @@
+{
+  "claim": "pass rate 0.547 mean \u00b1 0.004 (95% CI), worst 0.532; 10932 of 20000 case runs passed, 0 errors, 0 missing; 20 runs, 20 completed, 0 failed; via cases-jsonl-v1; lock 39b360a5 (1000 cases); plan db2cc9a2 (2 of 3 in repo); ledger 14929f01; tallylock check",
+  "format": "tallylock.registry-entry.v1",
+  "links": [
+    "https://github.com/TriplePassLabs/tallylock-noise-study"
+  ],
+  "plan_id": "db2cc9a2d5fb9dea0700e51b1c9b3186d8316eee6f6980021d58d8879ef56a94",
+  "source": "tallylock",
+  "submitted_by": "Triple::Pass Labs",
+  "title": "Phi-4-mini-instruct on MMLU-Pro, temperature 0.7",
+  "trust": "anchored"
+}

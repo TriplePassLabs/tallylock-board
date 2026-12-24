@@ -1,0 +1,12 @@
+{
+  "claim": "pass rate 0.474 mean \u00b1 0.006 (95% CI), worst 0.450; 9487 of 20000 case runs passed, 0 errors, 0 missing; 20 runs, 20 completed, 0 failed; via cases-jsonl-v1; lock 39b360a5 (1000 cases); plan 5ea5becc (2 of 3 in repo); ledger 29e0d840; tallylock check",
+  "format": "tallylock.registry-entry.v1",
+  "links": [
+    "https://github.com/TriplePassLabs/tallylock-noise-study"
+  ],
+  "plan_id": "5ea5becc378a9d975cce746061a673ab6c5407abfd789af653cbe41763ee1942",
+  "source": "tallylock",
+  "submitted_by": "Triple::Pass Labs",
+  "title": "SmolLM3-3B on MMLU-Pro, temperature 0.7",
+  "trust": "anchored"
+}
