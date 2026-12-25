@@ -7,7 +7,7 @@ The public registry behind the [Receipts Board](https://triplepasslabs.com/tally
 - The average score of each entry with its 95% range, the best single run, and the number of runs behind them.
 - For an entry with a lock (a fixed list of test cases): the pass rate, a mark for every run, failed runs by name, and the cost and the human interventions when the lock has rules for them.
 - Which entries are too close to tell apart.
-- A rank only among entries with the same test set, harness, prompt and decoding settings.
+- Entries in one list only when they have the same test set, harness, prompt and decoding settings. The list is sorted by score. It gives no places, and it says which two are too close to call.
 - What stands behind the times: `anchored` (public timestamp services and Bitcoin), `signed`, or `declared` (the submitter says so).
 - How many runs the record of an entry has room for. The last runs can be left out before somebody submits, and only a record with exactly its number of runs shows that none is missing.
 - What each benchmark asks, in one sentence of this registry's owner (`registry/benchmarks.json`).
